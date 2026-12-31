@@ -1,0 +1,6 @@
+{
+  "name": "Missing Piece: Quiz City",
+  "description": "Interactive 3D puzzle-diorama trivia city builder where every correct answer snaps interlocking house pieces onto a floating blueprint island.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
